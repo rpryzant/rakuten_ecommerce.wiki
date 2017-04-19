@@ -35,9 +35,6 @@ generate item description automatically
 
 ## CONSTRAINT AND RISK
 ## CLIENTS
-1. Ichiba ECC
-2. Rakuma
-3. Ichiba UX (BIS)
 
 ## TIMELINE
 
