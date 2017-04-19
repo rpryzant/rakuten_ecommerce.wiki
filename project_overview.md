@@ -1,4 +1,3 @@
-
 ## BACKGROUND & OBJECTIVE
 ### Context
 sellers need to write descriptions for their items manually
@@ -34,7 +33,12 @@ generate item description automatically
 1. Sales increase of items with descriptions containing influential keywords and writing style
 2. Coverage of automatically generated & human approved item description
 
+## CONSTRAINT AND RISK
 ## CLIENTS
 1. Ichiba ECC
 2. Rakuma
 3. Ichiba UX (BIS)
+
+## TIMELINE
+
+## TEAM MEMBER
